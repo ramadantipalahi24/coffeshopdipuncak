@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Misty Peaks</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <div class="nav">
+        <a class="logo" href="index.html">MISTY PEAKS</a>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="coffee-shop.html">Coffee Shop</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="popular.html">Popular Places</a>
+            <a href="media.html">Video & Audio</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </div>
+</header>
+
+<section class="page-hero">
+    <h1>Contact</h1>
+    <p>Kirim masukan untuk pengembangan Misty Peaks</p>
+</section>
+
+<section class="container">
+    <h2>Kritik dan Saran</h2>
+    <p class="intro">
+        Punya rekomendasi coffee shop atau masukan tentang website ini?
+        Silakan isi form berikut.
+    </p>
+
+    <form id="contactForm">
+        <div class="form-row">
+            <div>
+                <label for="name">Nama</label>
+                <input id="name" type="text" placeholder="Nama lengkap" required>
+            </div>
+
+            <div>
+                <label for="email">Email</label>
+                <input id="email" type="email" placeholder="nama@email.com" required>
+            </div>
+        </div>
+
+        <label for="subject">Subjek</label>
+        <select id="subject" required>
+            <option value="">Pilih kategori</option>
+            <option>Rekomendasi tempat</option>
+            <option>Kritik website</option>
+            <option>Saran</option>
+        </select>
+
+        <label for="message">Pesan</label>
+        <textarea id="message" placeholder="Tuliskan kritik atau saran..." required></textarea>
+
+        <button class="btn" type="submit">Kirim Pesan</button>
+    </form>
+
+    <p class="notice">
+        Form ini menggunakan validasi JavaScript untuk demonstrasi tugas.
+        Pesan belum disimpan ke server.
+    </p>
+</section>
+
+<footer>
+    <p><strong>MISTY PEAKS</strong> · Coffee Shop Guide Puncak Bogor</p>
+    <p>Website informasi tempat, suasana, dan pengalaman ngopi di kawasan Puncak.</p>
+    <small>© <span id="year"></span> Ramadan tipalahi.</small>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

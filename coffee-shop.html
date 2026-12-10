@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee Shop | Misty Peaks</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <div class="nav">
+        <a class="logo" href="index.html">MISTY PEAKS</a>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="coffee-shop.html">Coffee Shop</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="popular.html">Popular Places</a>
+            <a href="media.html">Video & Audio</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </div>
+</header>
+
+<section class="page-hero">
+    <h1>Coffee Shop</h1>
+    <p>Temukan inspirasi tempat ngopi di Puncak</p>
+</section>
+
+<section class="container">
+    <h2>Jelajahi Tempat</h2>
+
+    <form id="searchForm">
+        <label for="keyword">Cari nama atau suasana tempat</label>
+        <div class="form-row">
+            <input id="keyword" type="search" placeholder="Contoh: view gunung, outdoor, nama tempat">
+            <button class="btn" type="submit">Cari</button>
+        </div>
+    </form>
+
+    <p class="notice">
+        Catatan: kartu di bawah merupakan contoh tampilan katalog.
+        Pastikan alamat, jam buka, dan fasilitas diverifikasi sebelum
+        dipakai sebagai informasi faktual.
+    </p>
+
+    <div class="grid">
+        <article class="card">
+            <img src="img/mahiran.jpg" alt="Suasana ruang kopi Coffe Mahiran">
+            <div class="card-body">
+                <span class="tag">Cozy Ambience</span>
+                <h3>Coffe Mahiran</h3>
+                <p>Tempat ngopi dengan suasana nyaman dan udara sejuk khas Puncak.</p>
+            </div>
+        </article>
+
+        <article class="card">
+            <img src="img/nako.jpg" alt="Penyajian kopi di Kopi Nako Jadi">
+            <div class="card-body">
+                <span class="tag">Coffee Experience</span>
+                <h3>Kopi Nako Jadi</h3>
+                <p>Pilihan kopi dan ruang santai yang cocok untuk kumpul di kawasan Puncak.</p>
+            </div>
+        </article>
+
+        <article class="card">
+            <img src="img/alam.jpg" alt="Secangkir kopi di Kembali ke Alam Rimba">
+            <div class="card-body">
+                <span class="tag">Nature & Forest</span>
+                <h3>Kembali ke Alam Rimba</h3>
+                <p>Nuansa pepohonan rimbun dan udara pegunungan yang tenang untuk bersantai.</p>
+            </div>
+        </article>
+    </div>
+</section>
+
+<footer>
+    <p><strong>MISTY PEAKS</strong> · Coffee Shop Guide Puncak Bogor</p>
+    <p>Website informasi tempat, suasana, dan pengalaman ngopi di kawasan Puncak.</p>
+    <small>© <span id="year"></span> Ramadan tipalahi.</small>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
